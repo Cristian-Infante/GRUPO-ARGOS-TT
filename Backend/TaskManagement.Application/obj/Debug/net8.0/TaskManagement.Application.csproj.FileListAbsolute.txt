@@ -1,0 +1,15 @@
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.deps.json
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.dll
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.pdb
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.dll
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.pdb
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfoInputs.cache
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfo.cs
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskMana.B5C26166.Up2Date
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.dll
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\refint\TaskManagement.Application.dll
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.pdb
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\Backend\TaskManagement.Application\obj\Debug\net8.0\ref\TaskManagement.Application.dll

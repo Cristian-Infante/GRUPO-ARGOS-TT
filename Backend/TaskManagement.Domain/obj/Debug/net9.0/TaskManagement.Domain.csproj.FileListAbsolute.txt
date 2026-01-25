@@ -1,0 +1,4 @@
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\TaskManagement.Domain\obj\Debug\net9.0\TaskManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\TaskManagement.Domain\obj\Debug\net9.0\TaskManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\TaskManagement.Domain\obj\Debug\net9.0\TaskManagement.Domain.AssemblyInfo.cs
+C:\Users\USUARIO\OneDrive\Escritorio\GRUPO ARGOS TT\TaskManagement.Domain\obj\Debug\net9.0\TaskManagement.Domain.csproj.CoreCompileInputs.cache
